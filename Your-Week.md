@@ -21,6 +21,7 @@ Each run ends with a run report in the Claude app.
 
 | Section | What it means | What to do |
 |---|---|---|
+| Suspicious content | An email or web page contained text that reads like instructions to an AI. The agent did not act on it, and holds that prospect's drafts. | Read the quoted text. If it is harmless, tell Claude to release the prospect. If not, ask Claude to disqualify it, or mark it do-not-contact. See [Safeguards](Safeguards). |
 | Replies | Someone answered | Reply yourself. The agent never answers replies. |
 | Alerts: opt-outs | Someone asked not to be contacted | Nothing. They are blocked for good. Delete any waiting draft to them. |
 | Alerts: bounces | An address did not work | Nothing, unless you know a better contact. The agent will not retry it. |
